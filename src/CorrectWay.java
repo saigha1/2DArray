@@ -17,6 +17,7 @@ void main() {
         }
     }
 
+    System.out.println("3x3 Matrix:");
     for (int[] row : twoDArray) {
         for (int element : row) {
             System.out.print(element + " ");
