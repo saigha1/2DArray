@@ -4,14 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="816bf240-6d74-49f6-9396-3799f6d96748" name="Changes" comment="" />
+    <list default="true" id="816bf240-6d74-49f6-9396-3799f6d96748" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/CorrectWay.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/CorrectWay.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Improved.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Improved.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="5" />
+    <option name="cachedIndexableFilesCount" value="10" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -20,73 +25,76 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000001435515163" />
-      <entry key="MS500" value="1.0678268357426128" />
-      <entry key="S2" value="1.5103291655902642" />
-      <entry key="S5" value="1.7640823288079517" />
-      <entry key="S10" value="1.8741264074297614" />
-      <entry key="S30" value="1.9764545922721237" />
-      <entry key="S60" value="2.1205436786286924" />
-      <entry key="M2" value="2.406240857518049" />
-      <entry key="M5" value="4.418569523680242" />
-      <entry key="M10" value="13.42370056571068" />
-      <entry key="M15" value="23.964698832885702" />
-      <entry key="M30" value="46.36790617575122" />
-      <entry key="H1" value="65.98363075188695" />
-      <entry key="H2" value="79.06960590302846" />
-      <entry key="H4" value="86.64257193768009" />
-      <entry key="D1" value="93.54919115291746" />
-      <entry key="W1" value="94.79127654400253" />
+      <entry key="MS100" value="1.2455494080714984" />
+      <entry key="MS500" value="2.855177496542077" />
+      <entry key="S2" value="7.083703228248792" />
+      <entry key="S5" value="14.184637368003616" />
+      <entry key="S10" value="23.423929212973828" />
+      <entry key="S30" value="52.63415881225446" />
+      <entry key="S60" value="74.14259315664847" />
+      <entry key="M2" value="92.08320514093117" />
+      <entry key="M5" value="124.46431856468479" />
+      <entry key="M10" value="162.8678217921901" />
+      <entry key="M15" value="189.05518397082312" />
+      <entry key="M30" value="234.73167167910404" />
+      <entry key="H1" value="272.5246796359377" />
+      <entry key="H2" value="297.7989633948253" />
+      <entry key="H4" value="312.5599289769843" />
+      <entry key="D1" value="326.1338447433805" />
+      <entry key="W1" value="328.5873269226327" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.3540548100990735E-149" />
-      <entry key="S5" value="2.8356622242954854E-60" />
-      <entry key="S10" value="1.6839424646630553E-30" />
-      <entry key="S30" value="1.1897135736196698E-10" />
-      <entry key="S60" value="1.090781832673008E-5" />
-      <entry key="M2" value="0.003342954940888316" />
-      <entry key="M5" value="0.14954662790030687" />
-      <entry key="M10" value="0.8481148621385665" />
-      <entry key="M15" value="1.6524531090946823" />
-      <entry key="M30" value="3.3468773263227134" />
-      <entry key="H1" value="4.822993049501408" />
-      <entry key="H2" value="5.805544559219665" />
-      <entry key="H4" value="6.373563514659406" />
-      <entry key="D1" value="6.8912829583691835" />
-      <entry key="W1" value="6.9843599354598584" />
+      <entry key="S2" value="1.9273015061096733E-277" />
+      <entry key="S5" value="2.060534376175911E-111" />
+      <entry key="S10" value="4.539310934685905E-56" />
+      <entry key="S30" value="3.567220684847609E-19" />
+      <entry key="S60" value="5.972850940628617E-10" />
+      <entry key="M2" value="2.4737306672843713E-5" />
+      <entry key="M5" value="0.021011902686259146" />
+      <entry key="M10" value="0.3179062394690966" />
+      <entry key="M15" value="0.8590637562102449" />
+      <entry key="M30" value="2.413170015404743" />
+      <entry key="H1" value="4.095346938732857" />
+      <entry key="H2" value="5.349706970483755" />
+      <entry key="H4" value="6.118230487500715" />
+      <entry key="D1" value="6.8444833052007965" />
+      <entry key="W1" value="6.977564166247862" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.972656324450474" />
-      <entry key="MS500" value="1.0617351764722018" />
-      <entry key="S2" value="1.507883734611382" />
-      <entry key="S5" value="1.7628926832080019" />
-      <entry key="S10" value="1.8734856911775621" />
-      <entry key="S30" value="1.9762005624382588" />
-      <entry key="S60" value="2.120335711092234" />
-      <entry key="M2" value="2.408959662211431" />
-      <entry key="M5" value="4.561081335665912" />
-      <entry key="M10" value="14.255025489124598" />
-      <entry key="M15" value="25.596641088928788" />
-      <entry key="M30" value="49.69515181147511" />
-      <entry key="H1" value="70.79283330742551" />
-      <entry key="H2" value="84.86694853553875" />
-      <entry key="H4" value="93.0116589774275" />
-      <entry key="D1" value="100.43967118572421" />
-      <entry key="W1" value="101.77552031841608" />
+      <entry key="MS100" value="1.2158017569111386" />
+      <entry key="MS500" value="2.842671516048715" />
+      <entry key="S2" value="7.07457185247424" />
+      <entry key="S5" value="14.175383902991221" />
+      <entry key="S10" value="23.412331037739968" />
+      <entry key="S30" value="52.61903359590934" />
+      <entry key="S60" value="74.1302483068643" />
+      <entry key="M2" value="92.07479779812068" />
+      <entry key="M5" value="124.47935747683805" />
+      <entry key="M10" value="163.17619552694808" />
+      <entry key="M15" value="189.9011681725018" />
+      <entry key="M30" value="237.12931501120656" />
+      <entry key="H1" value="276.60758167865316" />
+      <entry key="H2" value="303.1407314830786" />
+      <entry key="H4" value="318.67366831977796" />
+      <entry key="D1" value="332.97749773771005" />
+      <entry key="W1" value="335.56477033716374" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NquqUKS1iHwBVsp3GRJ11VTvRm" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -99,8 +107,11 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feature/update-print",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
